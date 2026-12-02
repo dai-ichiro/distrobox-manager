@@ -1,0 +1,4 @@
+{
+  "ContainerName": "llama-sycl",
+  "Command": "sh /home/hoge/distrobox/llama-sycl/serve.sh"
+}
