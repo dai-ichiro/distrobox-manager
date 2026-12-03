@@ -11,6 +11,14 @@ public partial class MainViewModel : ViewModelBase
 {
     private readonly AppConfig _config = AppConfig.Load();
 
+    [ObservableProperty]
+    private string _containerName;
+
+    public MainViewModel()
+    {
+        _containerName = _config.ContainerName;
+    }
+
     private string StartCommand => $"distrobox enter {_config.ContainerName} -- {_config.Command}";
     private string StopCommand => $"distrobox stop {_config.ContainerName} -Y";
 
