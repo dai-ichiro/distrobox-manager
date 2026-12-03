@@ -16,9 +16,9 @@ distrobox llama-sycl -Y
 - **OS**: Ubuntu 26.04
 - **フレームワーク**: .NET 10.0
 
-## 設定ファイル (`settings.json`)
+## 設定ファイル (`config.json`)
 
-実行ファイル (`MyGuiApp`) と同じフォルダに `settings.json` を配置して動作を設定します。
+実行ファイル (`MyGuiApp`) と同じフォルダに `config.json` を配置して動作を設定します。
 
 ```json
 {
