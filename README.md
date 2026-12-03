@@ -4,7 +4,7 @@ distrobox のコンテナーを起動・停止するためのアプリケーシ�
 
 ## 概要
 
-指定した WSL コンテナー（例: llama-sycl`）を起動し、コンテナー内のスクリプトを実行、停止するための GUI ツールです。内部では次の 2 つのコマンドを実行します。
+指定した distrobox コンテナー（例: llama-sycl`）を起動し、コンテナー内のスクリプトを実行、停止するための GUI ツールです。内部では次の 2 つのコマンドを実行します。
 
 ```
 distrobox enter llama-sycl -- sh /home/hoge/distrobox/llama-sycl/serve.sh 
