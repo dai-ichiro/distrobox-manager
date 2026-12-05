@@ -8,7 +8,7 @@ distrobox のコンテナーを起動・停止するためのアプリケーシ�
 
 ```
 distrobox enter llama-sycl -- sh /home/hoge/distrobox/llama-sycl/serve.sh 
-distrobox llama-sycl -Y
+distrobox stop llama-sycl -Y
 ```
 
 ## 動作環境
